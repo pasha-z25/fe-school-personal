@@ -62,3 +62,30 @@ body {
   margin-left: auto;
   margin-right: auto;
 }
+
+.faq-group {
+  .faq-item {
+    border: 1px solid lightgray;
+
+    .faq-title {
+      padding: 0.5rem 1rem;
+      background-color: lightgray;
+      cursor: pointer;
+    }
+    .faq-description {
+      display: none;
+      padding: 0.5rem 1rem;
+    }
+  }
+}
+
+.faq-group .faq-item:first-child {
+  border-radius: 8px 8px 0 0;
+}
+.faq-group .faq-item:last-child {
+  border-radius: 0 0 8px 8px;
+}
+
+#taskList {
+  margin-block: 2rem;
+}
